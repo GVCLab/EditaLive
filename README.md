@@ -32,6 +32,7 @@
 - [ ] Fix bugs (If you encounter any issues, please feel free to open an issue or contact me! 🙏)
 - [ ] Release `training code`.
 - [ ] Enhance WebUI (Support custom reference image).
+- [x] **[2026.12.17]** 🥳 EditaLive is accepted by ICLR2027 🎉.
 - [x] **[2026.09.14]** 🔥 Release `inference code`, `config`, and `pretrained weights`. Enjoy! 🏄
 - [x] **[2026.08.27]** 🔥 Release `paper`.
 
